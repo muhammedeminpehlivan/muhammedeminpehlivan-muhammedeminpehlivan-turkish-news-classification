@@ -1,0 +1,2 @@
+,Test Accuracy,Test Macro-F1,Özellik sayısı,Seçilen C,Toplam süre (sn)
+TF-IDF + LogReg,0.9001468428781204,0.9018128098071322,124368,100.0,77.9
